@@ -2,10 +2,12 @@
 
 ## Purpose
 
-Crumbs are useful contributions that can strengthen the Whole Donuts world, +U
-Library, Donuts New School, Ambassador Path, or community-support work. They may
-be original writing, a practical lesson, a trusted resource, a connection, or a
-project idea.
+Crumbs are voluntary contributions of +U Flava that can strengthen the Whole
+Donuts world, +U Library, Donuts New School, Ambassador Path, or
+community-support work. They may be original writing, a practical lesson, a
+trusted resource, a connection, or a project idea. Only through a future
+human-reviewed process may a crumb be gathered, consolidated, arranged,
+integrated, and recorded. The program grows through each person's touch.
 
 Donuts New School: Visionaries & Pioneers is a non-exclusive learning subject for
 learning, building, sharing useful work, and carrying community knowledge forward.
@@ -16,8 +18,9 @@ financial opportunity, donation reward, or automated path.
 
 The public prototype keeps the Crumb Saver invitation, protocol, and preparation
 template available. Its static Pages configuration has no approved submission
-runtime, so it does not accept, store, or discard a crumb. Do not link a
-separate submission endpoint until its owner supplies and verifies it.
+runtime, so it does not collect, accept, store, record, or discard a crumb. Do
+not link a separate submission endpoint until its owner supplies and verifies
+it.
 
 ## Reviewed path
 
